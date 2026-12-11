@@ -18,4 +18,4 @@ Settings: `.env.example`. Routes: `src/app.ts`. The web app is in [clients](http
 
 `npm run vercel-build` bundles the server into one function (`.vercel/output`), which the `todone-server` project deploys.
 
-GPL-3.0, see [LICENSE](LICENSE).
+Proprietary, all rights reserved; see [LICENSE](LICENSE).

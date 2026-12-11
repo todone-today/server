@@ -2,7 +2,7 @@
   "name": "@todone/server",
   "version": "0.2.0",
   "description": "todone's API: accounts and teams (Better Auth), lists, integrations, push reminders and the public calendar and Markdown links.",
-  "license": "GPL-3.0-only",
+  "license": "UNLICENSED",
   "private": true,
   "type": "module",
   "scripts": {
